@@ -25,19 +25,25 @@ This project focuses on analyzing ride-booking data from Ola. It involves a robu
 
 
 ### 1. Overall Dashboard
-![Overall Dashboard](Screenshots/overall.png)
+
+<img width="1317" height="750" alt="over-all" src="https://github.com/user-attachments/assets/2e7060c1-ac2a-44e7-935d-a973ed4c9de8" />
+
 
 ### 2. Vehicle Type Dashboard
-![Vehicle Type Dashboard](Screenshots/vehicle_type.png)
+<img width="1333" height="752" alt="vehical-type" src="https://github.com/user-attachments/assets/2f4e2802-4b9b-4030-8924-8aa673439457" />
+
 
 ### 3. Revenue Dashboard
-![Revenue Dashboard](Screenshots/revenue.png)
+<img width="1330" height="750" alt="revenue" src="https://github.com/user-attachments/assets/593a8ec7-dae2-4962-b8d3-1b6cb61e4b69" />
+
 
 ### 4. Cancellation Dashboard
-![Cancellation Dashboard](Screenshots/cancellation.png)
+<img width="1315" height="742" alt="cancelation" src="https://github.com/user-attachments/assets/6c31a984-a0de-4008-bd3a-37733d6eb3f5" />
+
 
 ### 5. Ratings Dashboard
-![Ratings Dashboard](Screenshots/ratings.png)
+<img width="1330" height="752" alt="ratings" src="https://github.com/user-attachments/assets/a93a7f4a-2a6e-4195-a936-437d8d155d7d" />
+
 
 
 ## 🚀 How to Use This Project
@@ -48,6 +54,3 @@ This project focuses on analyzing ride-booking data from Ola. It involves a robu
    - Open `PowerBI/ola_dashboard.pbix` in Power BI Desktop to interact with the visualizations. (If necessary, you may need to update the data source path in Power BI to point to the `Dataset/Bookings.csv` file).
 4. **Presentation:**
    - Open the `.pptx` file in the `Presentation/` folder for an executive summary of the project.
-
-## 📜 License
-This project is open-source and available under the MIT License.
